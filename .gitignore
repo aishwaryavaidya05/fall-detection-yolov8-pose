@@ -2,7 +2,14 @@ venv/
 .venv/
 __pycache__/
 *.pyc
+
 runs/
 datasets/
+snapshots/
+
+*.mp4
+*.pt
+*.pth
+
 .vscode/
 .env
